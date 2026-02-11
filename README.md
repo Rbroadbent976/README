@@ -1,1 +1,14 @@
-# README
+## Hey 👋, This is Richard E Broadbent
+[![Gmail Badge](https://img.shields.io/badge/-rbroadbent976@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:rbroadbent976@gmail.com)](mailto:rbroadbent976@gmail.com) 
+[![Linkedin Badge](https://img.shields.io/badge/-www.linkedin.com/in/richardbroadbentbia88-0072b1?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/www.linkedin.com/in/richardbroadbentbia88/)](https://www.linkedin.com/in/www.linkedin.com/in/richardbroadbentbia88/) [![Github Badge](https://img.shields.io/badge/-Rbroadbent976-grey?style=flat&logo=github&logoColor=white&link=https://github.com/Rbroadbent976/)](https://www.github.com/Rbroadbent976/) [![Portfolio Badge](https://img.shields.io/badge/portfolio-web-blue?style=flat&link=rbroadbent976@gmail.com/)](rbroadbent976@gmail.com/) <p align='left'>I am a Business Intelligence Analyst with a strong foundation in data analysis, SQL, reporting, and business systems, currently advancing my technical and analytical skills at TripleTen. I bring hands-on experience from warehouse operations and logistics coordination, where I led teams, improved productivity, and supported data-driven operational decisions.
+
+My background includes requirements gathering, KPI development, dashboarding, data modeling, and operational reporting, with a focus on translating business needs into scalable, automated system solutions. I have analyzed inventory and operational data to produce actionable insights that improve efficiency, accuracy, and performance across teams.
+
+I am known for my clear communication, stakeholder collaboration, and proactive problem-solving mindset. I thrive in environments where business processes, data, and technology intersect, and I am especially interested in business systems optimization, automation, and continuous improvement.
+
+Driven by a long-standing curiosity for technology, I enjoy learning new tools, building functional solutions, and understanding how systems work beneath the surface. My goal is to contribute as a Business Systems Analyst or Business Intelligence Analyst, helping organizations scale intelligently while maintaining excellence, reliability, and security.</p><p align='left'> You can view my resume <a href='file:///C:/Users/rbroa/OneDrive/Desktop/Resume/Richard_Broadbent_Resume.pdf ' target=_blank><u>here</u>.</a></p>
+## Some of my Github Stats
+<p align=left> <img src=https://komarev.com/ghpvc/?username=Rbroadbent976 alt=Rbroadbent976 /> </p>
+
+[![Github stats](https://github-readme-stats.vercel.app/api?username=Rbroadbent976&show_icons=true&include_all_commits=true)](https://github.com/Rbroadbent976/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Rbroadbent976&layout=compact)](https://github.com/Rbroadbent976/github-readme-stats)
